@@ -1,6 +1,6 @@
 #### Hi all,
 
-I am a theoretical physicist currently working at the Department of Physics of the Fluminense Federal University. Here is a short version of my CV.
+I am a theoretical physicist currently working as a Junior Professor at the Department of Physics of Fluminense Federal University (UFF). Here is a short version of my CV.
 
 - Junior Professor, Fluminense Federal University, Brazil (2024–present)
 - Postdoctoral Researcher, São Paulo State University, Brazil (2023–2024)
@@ -12,4 +12,4 @@ I am a theoretical physicist currently working at the Department of Physics of t
 - M.Sc. in Physics, São Paulo State University, Brazil (2010–2012)
 - B.Sc. in Physics, Federal University of Sergipe, Brazil (2006–2009)
 
-My main research interests span topics in integrable systems and applications in statistical physics and string theory.
+My research interests are in mathematical physics, with emphasis on integrable systems, conformal field theory, algebraic and representation-theoretic structures, and topological strings. 
